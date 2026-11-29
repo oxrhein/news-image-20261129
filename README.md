@@ -1,6 +1,6 @@
-[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
-[![rank](https://make.fun/badge/news-image-20261129/rhein/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard)
-[![reward](https://make.fun/badge/news-image-20261129/rhein/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/competitions/news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/oxrhein/news-image-20261129/rank.svg)](https://make.fun/competitions/news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/oxrhein/news-image-20261129/reward.svg)](https://make.fun/competitions/news-image-20261129)
 
 # Sunday 29 November 2026: the world in one day — 35 stories, 10 regions, 12 scenes
 
